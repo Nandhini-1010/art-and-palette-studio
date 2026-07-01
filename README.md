@@ -1,36 +1,189 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Art & Palette Studio
 
-## Getting Started
+A modern and responsive **Design Agency Homepage** built using **Next.js**, **TypeScript**, and **Tailwind CSS**. This project was developed as part of a **Next.js Developer Internship Assignment** to demonstrate frontend development skills, responsive UI design, and component-based architecture.
 
-First, run the development server:
+---
+
+## Project Overview
+
+Art & Palette Studio is a fictional creative design agency that showcases professional services, featured projects, and a contact form through a clean, modern, and fully responsive interface.
+
+The project focuses on:
+- Clean and reusable component architecture
+- Responsive layouts for desktop and mobile
+- Modern UI/UX design
+- Performance and maintainability
+
+---
+
+## Features
+
+### Hero Section
+- Agency name and branding
+- Professional tagline
+- Call-to-action button
+- Modern gradient background
+
+### Services Section
+- Four service cards
+- UI/UX Design
+- Web Development
+- Branding
+- Digital Marketing
+- Hover animations
+
+### Portfolio Section
+- Responsive project grid
+- Project thumbnails
+- Hover lift and zoom effects
+- Modern card design
+
+### Contact Section
+- Contact form
+- Name, Email, and Message fields
+- Basic form validation
+- Success message after submission
+
+---
+
+## Tech Stack
+
+- **Next.js 16**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+
+---
+
+## Project Structure
+
+```
+art-and-palette-studio
+│
+├── app
+│   ├── favicon.ico
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+│
+├── components
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── Services.tsx
+│   ├── ServiceCard.tsx
+│   ├── Portfolio.tsx
+│   ├── ProjectCard.tsx
+│   └── Contact.tsx
+│
+├── public
+│   └── images
+│
+├── README.md
+├── package.json
+└── tsconfig.json
+```
+
+---
+
+## Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Nandhini-1010/art-and-palette-studio.git
+```
+
+### Navigate into the project
+
+```bash
+cd art-and-palette-studio
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Responsive Design
 
-To learn more about Next.js, take a look at the following resources:
+The website is fully responsive and optimized for:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Desktop
+- Mobile
+- Tablet
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Assignment Requirements Covered
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Next.js (App Router)
+- Functional Components
+- Component-Based Architecture
+- Responsive Design
+- Hero Section
+- Services Section
+- Portfolio Section
+- Contact Section
+- Tailwind CSS
+- Form Validation
+- SEO Metadata
+- Custom Favicon
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## Additional Features
+
+- Smooth hover animations
+- Modern gradient backgrounds
+- Reusable components
+- Responsive navigation bar
+- Optimized images using Next/Image
+- Clean and minimal UI
+- Optimized images using Next/Image
+
+---
+
+## Live Demo
+
+**Vercel Deployment**
+
+```
+Add your Vercel URL here
+```
+
+---
+
+## GitHub Repository
+
+```
+https://github.com/Nandhini-1010/art-and-palette-studio.git
+```
+
+---
+
+## Author
+
+**Nandhini Hariraman**
+
+Built as part of the **Next.js Developer Internship Assignment**.
+
+---
+
+## License
+
+This project was created for educational and internship evaluation purposes.
