@@ -1,6 +1,17 @@
 "use client";
 
 import { useState } from "react";
+import { Inter, Manrope } from "next/font/google";
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["700"],
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 
 export default function Contact() {
   const [name, setName] = useState("");
@@ -35,11 +46,11 @@ export default function Contact() {
       <div className="max-w-2xl mx-auto">
 
         {/* Heading */}
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-4">
+        <h2 className={`${inter.className} text-4xl font-bold text-center mb-4`}>
           Contact Us
         </h2>
 
-        <p className="text-gray-300 text-center mb-10 leading-relaxed">
+        <p className={`${manrope.className} text-gray-300 text-center mb-10 leading-relaxed`}>
           Let’s build something amazing together.
         </p>
 
@@ -51,7 +62,7 @@ export default function Contact() {
             placeholder="Your Name"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="w-full rounded-xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+            className="w-full rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
           />
 
           <input
@@ -59,7 +70,7 @@ export default function Contact() {
             placeholder="Your Email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="w-full rounded-xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+            className="w-full rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400"
           />
 
           <textarea
@@ -67,12 +78,12 @@ export default function Contact() {
             rows={5}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            className="w-full rounded-xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 resize-none"
+            className="w-full rounded-2xl border border-white/20 bg-white/10 backdrop-blur-md px-4 py-3 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-400 resize-none"
           />
 
           <button
             type="submit"
-            className="w-full rounded-xl bg-white py-3 font-semibold text-slate-900 transition duration-300 hover:bg-gray-300"
+            className={`${manrope.className} w-full bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 transition-all duration-300 hover:scale-105`}
           >
             Send Message
           </button>

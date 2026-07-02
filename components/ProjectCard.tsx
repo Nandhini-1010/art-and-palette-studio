@@ -1,4 +1,9 @@
+import { Inter } from "next/font/google";
 import Image from "next/image";
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["600"],
+});
 type ProjectCardProps = {
   title: string;
   image: string;
@@ -18,7 +23,7 @@ export default function ProjectCard({ title, image }: ProjectCardProps) {
       </div>
 
       <div className="p-4">
-        <h3 className="text-lg font-semibold text-center">
+        <h3 className={`${inter.className} text-lg font-semibold text-center`}>
           {title}
         </h3>
       </div>

@@ -1,4 +1,15 @@
 import ServiceCard from "./ServiceCard";
+import { Inter, Manrope } from "next/font/google";
+
+const inter = Inter({
+  subsets: ["latin"],
+  weight: ["700"],
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400"],
+});
 
 export default function Services() {
   return (
@@ -7,11 +18,11 @@ export default function Services() {
      <div className="max-w-6xl mx-auto">
 
 
-      <h2 className="text-4xl font-bold text-center mb-4">
+      <h2 className={`${inter.className} text-4xl font-bold text-center mb-4`}>
         Our Services
       </h2>
 
-      <p className="text-gray-500 text-center mb-12 max-w-2xl mx-auto">
+      <p className={`${manrope.className} text-gray-600 text-center mb-8`}>
       We help businesses build modern digital experiences with design, development and strategy.
       </p>
 
