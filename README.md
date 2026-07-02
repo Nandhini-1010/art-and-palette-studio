@@ -52,6 +52,7 @@ The project focuses on:
 - **React**
 - **TypeScript**
 - **Tailwind CSS**
+- **Vercel (Deployment)**
 
 ---
 
@@ -163,7 +164,7 @@ The website is fully responsive and optimized for:
 **Vercel Deployment**
 
 ```
-Add your Vercel URL here
+https://art-and-palette-studio.vercel.app/
 ```
 
 ---
